@@ -33,12 +33,12 @@ World directions (FFprobe seconds, pitch 1.12). Each describes what a tap does. 
 - `kick.mp3` 1.96 — בְּעַט בַּכַּדּוּר אֶל הָאוֹת
 - `bike.mp3` 2.53 — קְפֹץ עִם הָאוֹפַנַּיִם אֶל הָאוֹת
 - `ocean.mp3` 2.16 — הַצֵּל אֶת הַחָבֵר עִם הָאוֹת
-- `clouds.mp3` 2.12 — טוּס דֶּרֶךְ הַטַּבַּעַת עִם הָאוֹת
+- `clouds.mp3` 2.03 — לְחַץ עַל הַטַּבַּעַת עִם הָאוֹת (pitch 1.115)
 - `factory.mp3` 2.76 — בּוֹא נָכִין מַמְתָּק! בְּחַר אֶת הָאוֹת
 
 The score clips use Hebrew masculine numerals for ממתקים. `earned-1` through `earned-29` are complete stage phrases, e.g. אלון, הרווחת שלושה עשר ממתקים! `total` says עכשיו יש לך. Numeric clips and `and-` variants form the cumulative count, with quiet edges shortened for joining. No speech model runs on the child's device.
 
-The ten `praise/` clips match the Hebrew captions in `src/coaching.ts`. `persist` and `retry` are reserved for successful retries, `better` and `progress` for improvement. Each clip lasts 1.05–1.85 seconds and follows the human-recorded answer.
+The 21 `praise/` clips match the Hebrew captions in `src/coaching.ts`. `persist` and `retry` are reserved for successful retries, `better` and `progress` for improvement. Eleven action clips celebrate the current activity, for example `race` (איזו עקיפה!) and `soccer` (איזה גול!). Each clip lasts 1.00–1.85 seconds and follows the human-recorded answer. Captions appear only when the corresponding audio starts.
 
 Navigation and audio-first play (same voice and license):
 
