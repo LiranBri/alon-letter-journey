@@ -1,6 +1,6 @@
 # Bipo — Hebrew gameplay voice
 
-These 29 cues and the `score/` and `praise/` clips contain gameplay directions, introductions, encouragement and candy counts only. No letter names, example words or isolated speech sounds were recorded. `find`, `word`, `pick`, `gates`, `through`, `bubble` and `listen` end before the answer.
+These 35 cues and the `score/` and `praise/` clips contain gameplay directions, introductions, encouragement and candy counts only. No letter names, example words or isolated speech sounds were recorded. `find`, `word`, `pick`, `gates`, `through`, `bubble`, `listen` and the six world directions below end before the answer.
 
 Voice credit for all clips including `score/` and `praise/`: [Piper Hebrew — Noa (medium)](https://huggingface.co/thewh1teagle/piper-he-noa/tree/23f8e06909e9a1e562a50f99df63e3785451379a) by thewh1teagle, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Keep the credit with redistributed audio; it is also embedded in each MP3.
 
@@ -26,6 +26,15 @@ Additional gameplay cues (FFprobe seconds and scripts):
 - `saved.mp3` 1.26 — הצלת חבר!
 - `stars.mp3` 1.84 — בוא נצייר בין הכוכבים!
 - `listen.mp3` 1.79 — באיזו אות מתחילה המילה?
+
+World directions (FFprobe seconds, pitch 1.12). Each describes what a tap does. Follow it with the separate human-recorded letter name.
+
+- `race-track.mp3` 1.95 — כַּוֵּן אֶת הַמְּכוֹנִית אֶל הָאוֹת
+- `kick.mp3` 1.96 — בְּעַט בַּכַּדּוּר אֶל הָאוֹת
+- `bike.mp3` 2.53 — קְפֹץ עִם הָאוֹפַנַּיִם אֶל הָאוֹת
+- `ocean.mp3` 2.16 — הַצֵּל אֶת הַחָבֵר עִם הָאוֹת
+- `clouds.mp3` 2.12 — טוּס דֶּרֶךְ הַטַּבַּעַת עִם הָאוֹת
+- `factory.mp3` 2.76 — בּוֹא נָכִין מַמְתָּק! בְּחַר אֶת הָאוֹת
 
 The score clips use Hebrew masculine numerals for ממתקים. `earned-1` through `earned-29` are complete stage phrases, e.g. אלון, הרווחת שלושה עשר ממתקים! `total` says עכשיו יש לך. Numeric clips and `and-` variants form the cumulative count, with quiet edges shortened for joining. No speech model runs on the child's device.
 

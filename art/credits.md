@@ -1,6 +1,8 @@
-# Word illustrations
+# Word illustrations and adventure props
 
-Microsoft Fluent Emoji 3D, packaged by [LobeHub](https://www.npmjs.com/package/@lobehub/fluent-emoji-3d/v/1.1.0), cropped and resized for local use. See `tools/words.mjs` for the Unicode identifiers.
+Microsoft Fluent Emoji 3D, packaged by [LobeHub](https://www.npmjs.com/package/@lobehub/fluent-emoji-3d/v/1.1.0), cropped, resized and composited for local use. The word cards, football, cyclist, dinosaurs, landscape elements, sea creatures and dessert toppings use this collection. See `tools/words.mjs`, `tools/sports.mjs`, `tools/air.mjs` and `tools/workshop.mjs` for the Unicode identifiers and transformations.
+
+World credits: [Racing and soccer](./sport-credits.md) · [Bikes and clouds](./air-credits.md) · [Ocean and candy factory](./workshop-credits.md).
 
 MIT License
 
