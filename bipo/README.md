@@ -1,6 +1,6 @@
 # Bipo — Hebrew gameplay voice
 
-These 35 cues and the `score/` and `praise/` clips contain gameplay directions, introductions, encouragement and candy counts only. No letter names, example words or isolated speech sounds were recorded. `find`, `word`, `pick`, `gates`, `through`, `bubble`, `listen` and the six world directions below end before the answer.
+These cues and the `score/` and `praise/` clips contain gameplay directions, introductions, encouragement and candy counts only. No letter names, example words or isolated speech sounds were recorded. The spoken directions end before the separate human-recorded examples.
 
 Voice credit for all clips including `score/` and `praise/`: [Piper Hebrew — Noa (medium)](https://huggingface.co/thewh1teagle/piper-he-noa/tree/23f8e06909e9a1e562a50f99df63e3785451379a) by thewh1teagle, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Keep the credit with redistributed audio; it is also embedded in each MP3.
 
@@ -39,3 +39,11 @@ World directions (FFprobe seconds, pitch 1.12). Each describes what a tap does. 
 The score clips use Hebrew masculine numerals for ממתקים. `earned-1` through `earned-29` are complete stage phrases, e.g. אלון, הרווחת שלושה עשר ממתקים! `total` says עכשיו יש לך. Numeric clips and `and-` variants form the cumulative count, with quiet edges shortened for joining. No speech model runs on the child's device.
 
 The ten `praise/` clips match the Hebrew captions in `src/coaching.ts`. `persist` and `retry` are reserved for successful retries, `better` and `progress` for improvement. Each clip lasts 1.05–1.85 seconds and follows the human-recorded answer.
+
+Navigation and audio-first play (same voice and license):
+
+- `unlocked` — נפתח עולם חדש! followed by `to-<stop>` naming the actual destination: `race`, `soccer`, `bike`, `ocean`, `clouds`, `factory`, `canyon`, `lagoon`, `forge`. The same destination cues work on return visits.
+- `locked` — העולם הזה עדיין נעול! followed by `left-1`–`left-9` with the remaining mission count · `arrow` — להמשיך, לחץ על הכפתור הצהוב!
+- `learn` — לחץ על האות ותגיד איתי! · `initial` — באיזו אות מתחילה המילה?
+- `jump`, `alien`, `steer` — jump, find the alien, or steer the ship, followed by the human letter name.
+- `album`, `hidden`, `sweet0`–`sweet7` — opening the collection, an undiscovered candy, or the selected sweet.
